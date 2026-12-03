@@ -1,0 +1,7 @@
+# Your private message data and secrets: never commit
+data/
+.env
+*.sqlite3
+__pycache__/
+.pytest_cache/
+.venv/
